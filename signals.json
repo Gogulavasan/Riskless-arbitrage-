@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-09T13:40:29+00:00",
+ "checked_at": "2026-12-10T04:36:46+00:00",
  "spot_live": true,
  "spot_source": "api.fxratesapi.com",
- "spot_as_of": "2026-12-09T13:40:00.000Z",
+ "spot_as_of": "2026-12-10T04:35:00.000Z",
  "spot_usd_base": {
-  "EUR": 0.9187121163,
-  "GBP": 0.7663951509,
-  "JPY": 161.2470172035,
-  "INR": 92.5378165977
+  "EUR": 0.9195061222,
+  "GBP": 0.767460127,
+  "JPY": 161.0630241018,
+  "INR": 92.586211238
  },
  "quotes_are_real": false,
  "quotes_as_of": "sample",
@@ -15,64 +15,64 @@
  "rows": [
   {
    "pair": "EUR/USD",
-   "spot": 1.0884802565001286,
+   "spot": 1.0875403391631708,
    "forward_points": 0.004942,
-   "market_forward": 1.0934222565001286,
-   "fair_forward": 1.0928582081508493,
-   "gap_bp": 20.500142742667254,
-   "net_bp": 10.464506232754907,
+   "market_forward": 1.0924823391631708,
+   "fair_forward": 1.0919145103937762,
+   "gap_bp": 20.655377003855236,
+   "net_bp": 10.61822003321228,
    "direction": "borrow_quote",
    "opportunity": true,
    "flags": []
   },
   {
    "pair": "GBP/USD",
-   "spot": 1.304809925826998,
+   "spot": 1.3029992892386448,
    "forward_points": 0.000509,
-   "market_forward": 1.3053189258269982,
-   "fair_forward": 1.305302382600841,
-   "gap_bp": 0.5015729000614119,
-   "net_bp": -9.157813745912314,
+   "market_forward": 1.303508289238645,
+   "fair_forward": 1.3034910626483938,
+   "gap_bp": 0.523017539680913,
+   "net_bp": -9.139361873583338,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": []
   },
   {
    "pair": "USD/JPY",
-   "spot": 161.2470172035,
+   "spot": 161.0630241018,
    "forward_points": -1.098,
-   "market_forward": 160.1490172035,
-   "fair_forward": 160.136790820942,
-   "gap_bp": 2.9996280031528264,
-   "net_bp": -6.206935429514458,
+   "market_forward": 159.9650241018,
+   "fair_forward": 159.95406455815328,
+   "gap_bp": 2.6918926082751375,
+   "net_bp": -6.519723633933156,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": []
   },
   {
    "pair": "USD/INR",
-   "spot": 92.5378165977,
+   "spot": 92.586211238,
    "forward_points": 0.6166,
-   "market_forward": 93.1544165977,
-   "fair_forward": 92.89138116775699,
-   "gap_bp": 114.01092632095148,
-   "net_bp": -85.20341160058221,
+   "market_forward": 93.20281123800001,
+   "fair_forward": 92.9399607122488,
+   "gap_bp": 113.87122944372682,
+   "net_bp": -85.33969006210958,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": [
-    "RED FLAG: annualised mispricing of +114.0 bp is far larger than what survives in liquid FX. Suspect mismatched tenors, wrong day-count, stale spot, or (for INR-type pairs) capital controls / onshore-offshore segmentation."
+    "RED FLAG: annualised mispricing of +113.9 bp is far larger than what survives in liquid FX. Suspect mismatched tenors, wrong day-count, stale spot, or (for INR-type pairs) capital controls / onshore-offshore segmentation."
    ]
   }
  ],
  "alerts": [
   {
    "pair": "EUR/USD",
-   "spot": 1.0884802565001286,
+   "spot": 1.0875403391631708,
    "forward_points": 0.004942,
-   "market_forward": 1.0934222565001286,
-   "fair_forward": 1.0928582081508493,
-   "gap_bp": 20.500142742667254,
-   "net_bp": 10.464506232754907,
+   "market_forward": 1.0924823391631708,
+   "fair_forward": 1.0919145103937762,
+   "gap_bp": 20.655377003855236,
+   "net_bp": 10.61822003321228,
    "direction": "borrow_quote",
    "opportunity": true,
    "flags": []
