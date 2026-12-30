@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-30T14:37:01+00:00",
+ "checked_at": "2026-12-30T20:53:41+00:00",
  "spot_live": true,
  "spot_source": "api.fxratesapi.com",
- "spot_as_of": "2026-12-30T14:36:00.000Z",
+ "spot_as_of": "2026-12-30T20:53:00.000Z",
  "spot_usd_base": {
-  "EUR": 0.9420281189,
-  "GBP": 0.786194153,
-  "JPY": 162.3370320995,
-  "INR": 93.7623182618
+  "EUR": 0.9435651058,
+  "GBP": 0.7874421349,
+  "JPY": 162.3650200646,
+  "INR": 93.7520170957
  },
  "quotes_are_real": false,
  "quotes_as_of": "sample",
@@ -15,50 +15,50 @@
  "rows": [
   {
    "pair": "EUR/USD",
-   "spot": 1.0615394380877858,
+   "spot": 1.0598102810851104,
    "forward_points": 0.004942,
-   "market_forward": 1.0664814380877858,
-   "fair_forward": 1.065809031686318,
-   "gap_bp": 25.058600604832613,
-   "net_bp": 14.978313187197127,
+   "market_forward": 1.0647522810851104,
+   "fair_forward": 1.0640729198806418,
+   "gap_bp": 25.359093366760117,
+   "net_bp": 15.275862384056687,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": [
-    "RED FLAG: annualised mispricing of +25.1 bp is far larger than what survives in liquid FX. Suspect mismatched tenors, wrong day-count, stale spot, or (for INR-type pairs) capital controls / onshore-offshore segmentation."
+    "RED FLAG: annualised mispricing of +25.4 bp is far larger than what survives in liquid FX. Suspect mismatched tenors, wrong day-count, stale spot, or (for INR-type pairs) capital controls / onshore-offshore segmentation."
    ]
   },
   {
    "pair": "GBP/USD",
-   "spot": 1.2719504414833775,
+   "spot": 1.2699345839894551,
    "forward_points": 0.000509,
-   "market_forward": 1.2724594414833776,
-   "fair_forward": 1.27243049654619,
-   "gap_bp": 0.9002508280599161,
-   "net_bp": -8.814774603694923,
+   "market_forward": 1.2704435839894552,
+   "fair_forward": 1.2704138782344208,
+   "gap_bp": 0.9253805207403867,
+   "net_bp": -8.793151977807335,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": []
   },
   {
    "pair": "USD/JPY",
-   "spot": 162.3370320995,
+   "spot": 162.3650200646,
    "forward_points": -1.098,
-   "market_forward": 161.23903209949998,
-   "fair_forward": 161.2193006894636,
-   "gap_bp": 4.808411513324195,
-   "net_bp": -4.368452678826033,
+   "market_forward": 161.2670200646,
+   "fair_forward": 161.2470959503649,
+   "gap_bp": 4.854535272925118,
+   "net_bp": -4.321571587193103,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": []
   },
   {
    "pair": "USD/INR",
-   "spot": 93.7623182618,
+   "spot": 93.7520170957,
    "forward_points": 0.6166,
-   "market_forward": 94.37891826180001,
-   "fair_forward": 94.12056135594929,
-   "gap_bp": 110.52059393272717,
-   "net_bp": -88.60833703434871,
+   "market_forward": 94.3686170957,
+   "fair_forward": 94.11022083159017,
+   "gap_bp": 110.54957620455231,
+   "net_bp": -88.58006392664704,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": [
