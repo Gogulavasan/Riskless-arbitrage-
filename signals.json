@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-31T01:28:33+00:00",
+ "checked_at": "2026-12-31T08:26:58+00:00",
  "spot_live": true,
  "spot_source": "api.fxratesapi.com",
- "spot_as_of": "2026-12-31T01:28:00.000Z",
+ "spot_as_of": "2026-12-31T08:26:00.000Z",
  "spot_usd_base": {
-  "EUR": 0.9436281826,
-  "GBP": 0.7875601378,
-  "JPY": 162.2890166169,
-  "INR": 93.6923121345
+  "EUR": 0.9453541037,
+  "GBP": 0.7879571275,
+  "JPY": 162.4710266566,
+  "INR": 93.7684146394
  },
  "quotes_are_real": false,
  "quotes_as_of": "sample",
@@ -15,54 +15,54 @@
  "rows": [
   {
    "pair": "EUR/USD",
-   "spot": 1.059739438095922,
+   "spot": 1.057804685129226,
    "forward_points": 0.004942,
-   "market_forward": 1.064681438095922,
-   "fair_forward": 1.0640017919554798,
-   "gap_bp": 25.37142536636771,
-   "net_bp": 15.28807358145499,
+   "market_forward": 1.062746685129226,
+   "fair_forward": 1.0620592572629386,
+   "gap_bp": 25.708856217726154,
+   "net_bp": 15.622199001551524,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": [
-    "RED FLAG: annualised mispricing of +25.4 bp is far larger than what survives in liquid FX. Suspect mismatched tenors, wrong day-count, stale spot, or (for INR-type pairs) capital controls / onshore-offshore segmentation."
+    "RED FLAG: annualised mispricing of +25.7 bp is far larger than what survives in liquid FX. Suspect mismatched tenors, wrong day-count, stale spot, or (for INR-type pairs) capital controls / onshore-offshore segmentation."
    ]
   },
   {
    "pair": "GBP/USD",
-   "spot": 1.2697443052329151,
+   "spot": 1.2691045808199761,
    "forward_points": 0.000509,
-   "market_forward": 1.2702533052329152,
-   "fair_forward": 1.2702235276635416,
-   "gap_bp": 0.9277566582553027,
-   "net_bp": -8.791107450991356,
+   "market_forward": 1.2696135808199762,
+   "fair_forward": 1.2695835618080644,
+   "gap_bp": 0.9357505475502043,
+   "net_bp": -8.784229178666024,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": []
   },
   {
    "pair": "USD/JPY",
-   "spot": 162.2890166169,
+   "spot": 162.4710266566,
    "forward_points": -1.098,
-   "market_forward": 161.1910166169,
-   "fair_forward": 161.1716158055716,
-   "gap_bp": 4.729245638302803,
-   "net_bp": -4.448918422423916,
+   "market_forward": 161.3730266566,
+   "fair_forward": 161.3523726602424,
+   "gap_bp": 5.029088517506332,
+   "net_bp": -4.144152252171833,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": []
   },
   {
    "pair": "USD/INR",
-   "spot": 93.6923121345,
+   "spot": 93.7684146394,
    "forward_points": 0.6166,
-   "market_forward": 94.3089121345,
-   "fair_forward": 94.05028775220333,
-   "gap_bp": 110.71768128388443,
-   "net_bp": -88.4160721991464,
+   "market_forward": 94.38501463940001,
+   "fair_forward": 94.12668102633062,
+   "gap_bp": 110.50344480870139,
+   "net_bp": -88.6250665384299,
    "direction": "borrow_quote",
    "opportunity": false,
    "flags": [
-    "RED FLAG: annualised mispricing of +110.7 bp is far larger than what survives in liquid FX. Suspect mismatched tenors, wrong day-count, stale spot, or (for INR-type pairs) capital controls / onshore-offshore segmentation."
+    "RED FLAG: annualised mispricing of +110.5 bp is far larger than what survives in liquid FX. Suspect mismatched tenors, wrong day-count, stale spot, or (for INR-type pairs) capital controls / onshore-offshore segmentation."
    ]
   }
  ],
